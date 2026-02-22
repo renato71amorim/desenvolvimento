@@ -91,6 +91,19 @@ Edite as variáveis conforme necessário.
 docker compose up -d
 ```
 
+### Verificar rede
+
+```bash
+
+docker ps --format "table {{.Names}}\t{{.Status}}\t{{.Networks}}"
+
+docker restart ticketz-acme-companion
+
+docker logs ticketz-acme-companion
+
+```
+
+
 ### Parar o ambiente
 
 ```bash

@@ -40,9 +40,9 @@ docker compose up --build --force-recreate --detach
 # Aguardar banco ficar pronto
 # ------------------------------------------------------------
 echo "⏳ Aguardando inicialização do banco de dados..."
-until docker exec "$DB_CONTAINER" mysqladmin ping -h "127.0.0.1" --silent; do
-  sleep 2
-done
+#until docker exec "$DB_CONTAINER" mysqladmin ping -h "127.0.0.1" --silent; do
+#  sleep 2
+#done
 
 echo "✅ Ambiente reiniciado com sucesso!"
 

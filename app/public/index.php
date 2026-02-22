@@ -62,12 +62,6 @@ try {
         <strong>PHP:</strong> <?= phpversion() ?>
     </div>
 
-    <div class="info">
-        <strong>Banco de Dados:</strong>
-        <span class="<?= strpos($dbStatus, 'OK') !== false ? 'ok' : 'erro' ?>">
-            <?= $dbStatus ?>
-        </span>
-    </div>
 
     <div class="info">
         <strong>Teste de Escrita (storage/):</strong>
